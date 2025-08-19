@@ -9,13 +9,13 @@
 		"JavaScript",
 		"Lark"
 	],
-	"homepage": "https://github.com/phuoc-le/action-lark-notify#readme",
+	"homepage": "https://github.com/herondlabs/action-lark-notify#readme",
 	"bugs": {
-		"url": "https://github.com/phuoc-le/action-lark-notify/issues"
+		"url": "https://github.com/herondlabs/action-lark-notify/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/phuoc-le/action-lark-notify.git"
+		"url": "git+https://github.com/herondlabs/action-lark-notify.git"
 	},
 	"license": "MIT",
 	"author": {
